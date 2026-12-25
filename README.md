@@ -1,5 +1,7 @@
 # New online shops in France and Sweden
 
+*[Version française](README.fr.md)*
+
 How many online shops open, on which platforms, and what they sell. Counted from the official lists of new domains, not from a ranking. Updated about once a week.
 
 **Latest count: 25 December 2026.** Domains registered from 25 November to 18 December 2026.
