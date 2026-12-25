@@ -1,31 +1,27 @@
 group,item,france,sweden
-total,Open shops,3649,796
+total,Open shops,3543,784
 total,Opening soon,855,151
-platform,Shopify,2468,637
-platform,WooCommerce,351,65
+platform,Shopify,2449,626
+platform,WooCommerce,349,64
 platform,PrestaShop,23,0
 platform,Quickbutik,0,9
-platform,Squarespace Commerce,8,0
-platform,WiziShop,5,0
-platform,Magento,3,5
-platform,Ecwid,1,0
-platform,Sylius,1,0
-platform,Not recognised,789,80
-shown on site,Legal or terms page,3249,700
-shown on site,Business e-mail,1383,302
-shown on site,Valid company number,1664,186
-shown on site,Instagram,651,103
-shown on site,TikTok,380,41
-shown on site,Facebook,247,77
-category,"Home, furniture and decoration",417,44
-category,"Fashion, shoes and bags",353,35
-category,"Beauty, hair and wellness",288,27
-category,Personalised gifts and crafts,276,30
-category,"Children, toys and games",254,40
-category,Jewellery and watches,164,24
-category,Pets,161,26
-category,Food and drink,141,17
-category,Sport and outdoors,138,16
-category,Cars and motorbikes,108,13
-category,Electronics and gadgets,94,10
-category,No category named,1908,576
+platform,Other known platforms,18,5
+platform,Not recognised,704,80
+shown on site,Legal or terms page,3154,689
+shown on site,Business e-mail such as contact@,1360,299
+shown on site,Valid company number,1647,182
+shown on site,Instagram link,647,103
+shown on site,TikTok link,377,41
+shown on site,Facebook link,246,77
+category,"Home, furniture and decoration",407,41
+category,"Fashion, shoes and bags",350,35
+category,Personalised gifts and crafts,273,30
+category,"Children, toys and games",249,39
+category,"Beauty, hair and wellness",255,27
+category,Jewellery and watches,162,24
+category,Pets,159,24
+category,Food and drink,140,16
+category,Sport and outdoors,133,15
+category,Cars and motorbikes,105,13
+category,Electronics and gadgets,88,9
+category,No category named,1864,570

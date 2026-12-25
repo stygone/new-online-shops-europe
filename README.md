@@ -6,7 +6,7 @@ How many online shops open, on which platforms, and what they sell. Counted from
 
 | | France (.fr) | Sweden (.se, .nu) |
 |---|---:|---:|
-| Open shops found | 3,649 | 796 |
+| Open shops found | 3,543 | 784 |
 | Shops marked "opening soon" | 855 | 151 |
 | Days of domain lists checked | 24 | 19 |
 
@@ -14,14 +14,14 @@ How many online shops open, on which platforms, and what they sell. Counted from
 
 | Platform | France | Sweden |
 |---|---:|---:|
-| Shopify | 67.6% | 80.0% |
-| WooCommerce | 9.6% | 8.2% |
-| PrestaShop | 0.6% | 0% |
-| Quickbutik | 0% | 1.1% |
+| Shopify | 69.1% | 79.8% |
+| WooCommerce | 9.9% | 8.2% |
+| PrestaShop | 0.6% | 0.0% |
+| Quickbutik | 0.0% | 1.1% |
 | Other known platforms | 0.5% | 0.6% |
-| Not recognised | 21.6% | 10.1% |
+| Not recognised | 19.9% | 10.2% |
 
-PrestaShop, a French platform, runs only 23 of the 3,649 new French shops.
+PrestaShop, a French platform, was found in 23 of the 3,543 new French shops. These are shops that were online within about a month of registering a .fr domain; platforms that take longer to set up are counted too low. Studies of a whole year and of all endings give other shares.
 
 ## What do they sell?
 
@@ -29,36 +29,36 @@ Open shops in both countries whose title or description names a category. A shop
 
 | Category | Shops |
 |---|---:|
-| Home, furniture and decoration | 461 |
-| Fashion, shoes and bags | 388 |
-| Beauty, hair and wellness | 315 |
-| Personalised gifts and crafts | 306 |
-| Children, toys and games | 294 |
-| Jewellery and watches | 188 |
-| Pets | 187 |
-| Food and drink | 158 |
-| Sport and outdoors | 154 |
-| Cars and motorbikes | 121 |
-| Electronics and gadgets | 104 |
+| Home, furniture and decoration | 448 |
+| Fashion, shoes and bags | 385 |
+| Personalised gifts and crafts | 303 |
+| Children, toys and games | 288 |
+| Beauty, hair and wellness | 282 |
+| Jewellery and watches | 186 |
+| Pets | 183 |
+| Food and drink | 156 |
+| Sport and outdoors | 148 |
+| Cars and motorbikes | 118 |
+| Electronics and gadgets | 97 |
 
-For 2,484 of the 4,445 open shops (56%) the text did not name a category.
+For 2,434 of the 4,327 open shops (56%) the text did not name a category.
 
-## What do they show on day one?
+## What do young shops show?
 
 | Shown on the site | France | Sweden |
 |---|---:|---:|
 | Legal or terms page | 89.0% | 87.9% |
-| Business e-mail such as contact@ | 37.9% | 37.9% |
-| Valid company number | 45.6% | 23.4% |
-| Instagram link | 17.8% | 12.9% |
-| TikTok link | 10.4% | 5.2% |
-| Facebook link | 6.8% | 9.7% |
+| Business e-mail such as contact@ | 38.4% | 38.1% |
+| Valid company number | 46.5% | 23.2% |
+| Instagram link | 18.3% | 13.1% |
+| TikTok link | 10.6% | 5.2% |
+| Facebook link | 6.9% | 9.8% |
 
 ## How it is counted
 
 - Each new .fr, .se and .nu domain is opened some days after registration, in this count between 7 and 30 days. A shop that opens later is missed.
 - Only public pages are read, robots.txt is followed, and sites that block the check are left out. The real number is therefore higher.
-- Shops are recognised by software. Some shops are missed, and now and then another kind of site is counted. Empty template shops are left out.
+- Shops are recognised by software. Some shops are missed, and now and then another kind of site is counted. Empty template shops, price comparison sites and web agencies are left out.
 - Shops on .com and other endings are not included, so this is not the whole market.
 - Categories come from keywords, so read them as an indication.
 - No shop names, addresses or owners are published here.
